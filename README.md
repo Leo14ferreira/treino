@@ -1,2 +1,2 @@
-# treino
-fazendo este repositório para treinar
+# Treino
+Repositório feito para treino.
